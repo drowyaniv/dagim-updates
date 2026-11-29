@@ -1,0 +1,1 @@
+{"labels": ["blue_tilapia", "catfish", "common_carp", "damascus_barbel", "flathead_mullet", "galilee_tilapia", "redbelly_tilapia", "silver_carp", "thinlip_mullet"], "size": 224, "mean": [0.485, 0.456, 0.406], "std": [0.229, 0.224, 0.225], "model": "mobilenetv4_conv_medium.e500_r224_in1k", "top1": 0.788, "top3": 0.914}

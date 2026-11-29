@@ -1,8 +1,8 @@
 {
-    "versionCode":  12,
-    "versionName":  "0.12",
+    "versionCode":  13,
+    "versionName":  "0.13",
     "apk":  "dagim.apk",
-    "dataVersion":  12,
+    "dataVersion":  13,
     "files":  [
                   "content/catch_kinneret.json",
                   "content/methods.json",
@@ -17,6 +17,26 @@
                   "content/images/longhead_barbel.jpg",
                   "content/images/redbelly_tilapia.jpg",
                   "content/images/silver_carp.jpg",
-                  "content/images/thinlip_mullet.jpg"
-              ]
+                  "content/images/thinlip_mullet.jpg",
+                  "content/models/fishid.onnx",
+                  "content/models/labels.json"
+              ],
+    "hashes":  {
+                   "content/catch_kinneret.json":  "761be9e6b34e7f6a1912d78cd619e479d8a97ba38e4c8a77cdc59e7479f9ab7b",
+                   "content/methods.json":  "71a8f3fef9c6b5b36539a165344b2626258500d68533d0341bd2750e417d5807",
+                   "content/regulations_kinneret.json":  "01accd21b229535e95c41d324f11828ad3f0a02d05b0ff12e3223f9aced5e36d",
+                   "content/species_kinneret.json":  "d26048f621d1f82851b10abc723dd36c71f3c84cbc43aed5d57369d1d418b925",
+                   "content/images/catfish.jpg":  "31feaeb6d54c9575be60136aee793106605aabbfb1586d95e5851bb6669828da",
+                   "content/images/common_carp.jpg":  "ae92389456d4a40b5599e78e5501f7c39c3fb2396ef02ecfb7ea8f50050adcf5",
+                   "content/images/damascus_barbel.jpg":  "e4cc960abc0b97a94e5c8dd9026add6291d63604b547ec38022f1a0397f52e35",
+                   "content/images/flathead_mullet.jpg":  "85d443988653843a82cee93e5405525e4f687096b8ebc33a68f474d2c47ebc96",
+                   "content/images/galilee_tilapia.jpg":  "fe2e49ceca024e264680cebb542bc9310775b26638fdb8eb1e1319fa5c217251",
+                   "content/images/largescale_barbel.jpg":  "283148a70117f3db25395eb8729218fdbd3ac3d2c8bcdaf8183afc296bf51221",
+                   "content/images/longhead_barbel.jpg":  "ac18a61654982decd8126e81565d2d9052d2dd890fd0632f0626dccb85782fc4",
+                   "content/images/redbelly_tilapia.jpg":  "280520790c6bca70624ac82ef2a73809813d97c80ca9cffc79e065e033568e4b",
+                   "content/images/silver_carp.jpg":  "3ce3926369a2adb26a20274a525bbbc4ac125f49657e0055af47b4565e5b6b9f",
+                   "content/images/thinlip_mullet.jpg":  "f02ca4bafd69185749948e0f50e96406884f195dfe5251fe845a4b4f8783093f",
+                   "content/models/fishid.onnx":  "bd6c0b10c10721d969e72d0b52f1b9f55a613357fc36b5abf3dd037fee45e46b",
+                   "content/models/labels.json":  "9191b0565cce16d952b5c14e80f87bfafaac17e2adb6d47c5f30b99c669fe166"
+               }
 }
