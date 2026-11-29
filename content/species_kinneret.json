@@ -44,8 +44,8 @@
     "bait": "בצק מתוק (וניל, דבש, תות), תירס",
     "protectedNote": null,
     "note": null,
-    "image": null,
-    "credit": null,
+    "image": "images/blue_tilapia.jpg",
+    "credit": "primno · iNaturalist · CC BY-NC 4.0 · https://www.inaturalist.org/observations/358762998",
     "methods": [
       "chinese_spring",
       "float",
