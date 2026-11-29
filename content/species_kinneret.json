@@ -13,12 +13,13 @@
         "activity":  "יום",
         "spawn":  "אביב–קיץ",
         "tempC":  "20–30",
-        "bait":  "בצק, לחם",
+        "bait":  "תירס רגיל, בצק",
         "protectedNote":  null,
         "note":  "אחד הדגים המסחריים החשובים בכנרת",
         "image":  "images/galilee_tilapia.jpg",
         "credit":  "Bayçelebi E (2020) Distribution and diversity of fish from Seyhan, Ceyhan and Orontes river systems. Zoosystematics and Evolution 96(2): 747-767. https://doi.org/10.3897/zse.96.55837 | permission = This file is licensed under the Creative Commons Attribution 4.0 International license. You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. https://creativecommons.org/licenses/by/4.0CC BY 4.0 Creative Commons Attribution 4.0 truetrue Â· CC BY 4.0 Â· Wikimedia Commons",
         "methods":  [
+                        "chinese_spring",
                         "float",
                         "bottom"
                     ]
@@ -37,12 +38,13 @@
         "activity":  "יום",
         "spawn":  "אביב–קיץ",
         "tempC":  "22–32",
-        "bait":  "תולעים, בצק, תירס",
+        "bait":  "תירס רגיל, בצק, תולעים",
         "protectedNote":  null,
         "note":  null,
         "image":  null,
         "credit":  null,
         "methods":  [
+                        "chinese_spring",
                         "float",
                         "bottom"
                     ]
@@ -108,12 +110,13 @@
         "activity":  "שחר, ערב ולילה",
         "spawn":  "חורף. נודדת במעלה הנחלים בנובמבר–פברואר",
         "tempC":  "14–24",
-        "bait":  "תולעים",
+        "bait":  "תולעים; בז\u0027ירז\u0027ור – ג\u0027יגים ודמויים",
         "protectedNote":  null,
         "note":  "דג חורף מובהק",
         "image":  "images/longhead_barbel.jpg",
         "credit":  "(c) \nBorkenhagen K, Krupp F, some rights reserved (CC BY) Â· iNaturalist",
         "methods":  [
+                        "zirzur",
                         "bottom"
                     ]
     },
@@ -131,12 +134,13 @@
         "activity":  null,
         "spawn":  null,
         "tempC":  null,
-        "bait":  "תולעים, בצק",
+        "bait":  "תולעים, בצק; בז\u0027ירז\u0027ור – ג\u0027יגים ודמויים",
         "protectedNote":  null,
         "note":  null,
         "image":  "images/largescale_barbel.jpg",
         "credit":  "Borkenhagen K, Krupp F Â· CC BY 3.0 Â· Wikimedia Commons",
         "methods":  [
+                        "zirzur",
                         "bottom"
                     ]
     },
@@ -178,13 +182,15 @@
         "activity":  "לילה",
         "spawn":  "קיץ",
         "tempC":  "22–32",
-        "bait":  "כבד עוף, תולעים, דג פיתיון",
+        "bait":  "חזה עוף, קלמארי, שרימפס; גם בצק",
         "protectedNote":  null,
         "note":  "דג חזק. מומלץ חוט עבה",
         "image":  "images/catfish.jpg",
         "credit":  "Unknown authorUnknown author Â· Public domain Â· Wikimedia Commons",
         "methods":  [
-                        "heavy_bottom_night"
+                        "meat_bait",
+                        "chinese_spring",
+                        "bottom"
                     ]
     },
     {
@@ -201,15 +207,14 @@
         "activity":  "שחר, ערב ולילה",
         "spawn":  "אביב",
         "tempC":  "18–28",
-        "bait":  "תירס, בויליס, בצק, תולעים",
+        "bait":  "טייגר נאט, תירס, בצק",
         "protectedNote":  null,
         "note":  "מגיב טוב להאבסה (גראונדבייט)",
         "image":  "images/common_carp.jpg",
         "credit":  "(c) lonnyholmes, some rights reserved (CC BY-NC), uploaded by lonnyholmes Â· iNaturalist",
         "methods":  [
                         "carp_rig",
-                        "bottom",
-                        "float"
+                        "bottom"
                     ]
     },
     {
@@ -249,14 +254,15 @@
         "activity":  "יום",
         "spawn":  "מתרבה בים, לא בכנרת",
         "tempC":  "18–30",
-        "bait":  "לחם, בצק",
+        "bait":  "תערובת פיתיון על קפיץ, תירס סיליקון, פופ-אפ; ג\u0027יגים",
         "protectedNote":  null,
         "note":  null,
         "image":  "images/flathead_mullet.jpg",
         "credit":  "Diego Delso Â· CC BY-SA 4.0 Â· Wikimedia Commons",
         "methods":  [
-                        "float",
-                        "surface_bread"
+                        "chinese_spring",
+                        "zirzur",
+                        "float"
                     ]
     },
     {
@@ -273,14 +279,15 @@
         "activity":  "יום",
         "spawn":  "מתרבה בים, לא בכנרת",
         "tempC":  "18–30",
-        "bait":  "לחם, בצק",
+        "bait":  "תערובת פיתיון על קפיץ, תירס סיליקון, פופ-אפ; ג\u0027יגים",
         "protectedNote":  null,
         "note":  "שם עברי מדויק לאימות",
         "image":  "images/thinlip_mullet.jpg",
         "credit":  "etrusko25 Â· CC BY 4.0 Â· Wikimedia Commons",
         "methods":  [
-                        "float",
-                        "surface_bread"
+                        "chinese_spring",
+                        "zirzur",
+                        "float"
                     ]
     }
 ]

@@ -2,7 +2,7 @@
     "versionCode":  6,
     "versionName":  "0.6",
     "apk":  "dagim.apk",
-    "dataVersion":  5,
+    "dataVersion":  6,
     "files":  [
                   "content/methods.json",
                   "content/species_kinneret.json",
