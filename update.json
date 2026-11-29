@@ -1,0 +1,19 @@
+{
+    "versionCode":  2,
+    "versionName":  "0.2",
+    "apk":  "dagim.apk",
+    "dataVersion":  1,
+    "files":  [
+                  "content/species_kinneret.json",
+                  "content/images/catfish.jpg",
+                  "content/images/common_carp.jpg",
+                  "content/images/damascus_barbel.jpg",
+                  "content/images/flathead_mullet.jpg",
+                  "content/images/galilee_tilapia.jpg",
+                  "content/images/largescale_barbel.jpg",
+                  "content/images/longhead_barbel.jpg",
+                  "content/images/redbelly_tilapia.jpg",
+                  "content/images/silver_carp.jpg",
+                  "content/images/thinlip_mullet.jpg"
+              ]
+}
