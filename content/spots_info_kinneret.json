@@ -1,0 +1,463 @@
+{
+ "amnon": {
+  "fish": [
+   {
+    "species": "galilee_tilapia",
+    "videos": 2
+   },
+   {
+    "species": "barbels",
+    "videos": 1
+   },
+   {
+    "species": "flathead_mullet",
+    "videos": 1
+   },
+   {
+    "species": "redbelly_tilapia",
+    "videos": 1
+   }
+  ],
+  "methods": [
+   "zirzur"
+  ],
+  "kayak": false,
+  "videos": 3,
+  "bottom": "סלעי בזלת וחול",
+  "features": [],
+  "access": null,
+  "best": null,
+  "source": "וואלה 2022"
+ },
+ "beit_tsaida": {
+  "fish": [],
+  "methods": [],
+  "kayak": false,
+  "videos": 0,
+  "bottom": null,
+  "features": [
+   "שמורת טבע, לגונות וקנים"
+  ],
+  "access": null,
+  "best": null,
+  "source": "רשות הטבע והגנים"
+ },
+ "capernaum": {
+  "fish": [
+   {
+    "species": "barbels",
+    "videos": 1
+   }
+  ],
+  "methods": [],
+  "kayak": false,
+  "videos": 1,
+  "bottom": null,
+  "features": [],
+  "access": null,
+  "best": null,
+  "source": null
+ },
+ "duga": {
+  "fish": [],
+  "methods": [],
+  "kayak": false,
+  "videos": 0,
+  "bottom": null,
+  "features": [],
+  "access": "חניון לילה",
+  "best": null,
+  "source": "וואלה 2022"
+ },
+ "dugit": {
+  "fish": [
+   {
+    "species": "flathead_mullet",
+    "videos": 2
+   }
+  ],
+  "methods": [],
+  "kayak": false,
+  "videos": 2,
+  "bottom": null,
+  "features": [],
+  "access": null,
+  "best": null,
+  "source": null
+ },
+ "ein_gev": {
+  "fish": [
+   {
+    "species": "flathead_mullet",
+    "videos": 1
+   },
+   {
+    "species": "barbels",
+    "videos": 1
+   },
+   {
+    "species": "galilee_tilapia",
+    "videos": 1
+   },
+   {
+    "species": "common_carp",
+    "videos": 1
+   }
+  ],
+  "methods": [],
+  "kayak": true,
+  "videos": 4,
+  "bottom": null,
+  "features": [
+   "מעגן ומזח"
+  ],
+  "access": "נקודת יציאה לימי דייג בסירה",
+  "best": null,
+  "source": "שביליסט"
+ },
+ "ginosar": {
+  "fish": [
+   {
+    "species": "galilee_tilapia",
+    "videos": 1
+   }
+  ],
+  "methods": [
+   "zirzur",
+   "float"
+  ],
+  "kayak": false,
+  "videos": 2,
+  "bottom": null,
+  "features": [
+   "מעגן סירות"
+  ],
+  "access": null,
+  "best": null,
+  "source": "OSM"
+ },
+ "gofra": {
+  "fish": [
+   {
+    "species": "barbels",
+    "videos": 4
+   },
+   {
+    "species": "flathead_mullet",
+    "videos": 1
+   },
+   {
+    "species": "galilee_tilapia",
+    "videos": 1
+   },
+   {
+    "species": "common_carp",
+    "videos": 1
+   },
+   {
+    "species": "catfish",
+    "videos": 1
+   }
+  ],
+  "methods": [],
+  "kayak": true,
+  "videos": 5,
+  "bottom": null,
+  "features": [],
+  "access": "השכרת ציוד דייג; רמפה לסירות ואופנועי ים בתשלום",
+  "best": null,
+  "source": "וואלה 2022"
+ },
+ "halukim": {
+  "fish": [
+   {
+    "species": "barbels",
+    "videos": 1
+   },
+   {
+    "species": "galilee_tilapia",
+    "videos": 1
+   }
+  ],
+  "methods": [],
+  "kayak": true,
+  "videos": 1,
+  "bottom": null,
+  "features": [],
+  "access": null,
+  "best": null,
+  "source": null
+ },
+ "hamat_tiberias": {
+  "fish": [
+   {
+    "species": "barbels",
+    "videos": 2
+   },
+   {
+    "species": "galilee_tilapia",
+    "videos": 1
+   },
+   {
+    "species": "common_carp",
+    "videos": 1
+   }
+  ],
+  "methods": [
+   "float"
+  ],
+  "kayak": true,
+  "videos": 2,
+  "bottom": null,
+  "features": [
+   "מעיינות חמים נשפכים לאגם"
+  ],
+  "access": null,
+  "best": null,
+  "source": "OSM"
+ },
+ "haon": {
+  "fish": [],
+  "methods": [],
+  "kayak": false,
+  "videos": 0,
+  "bottom": null,
+  "features": [
+   "מזח"
+  ],
+  "access": null,
+  "best": null,
+  "source": "OSM"
+ },
+ "hukuk": {
+  "fish": [],
+  "methods": [],
+  "kayak": false,
+  "videos": 0,
+  "bottom": null,
+  "features": [],
+  "access": null,
+  "best": null,
+  "source": null
+ },
+ "jordan_inflow": {
+  "fish": [
+   {
+    "species": "barbels",
+    "videos": 0
+   }
+  ],
+  "methods": [
+   "zirzur"
+  ],
+  "kayak": false,
+  "videos": 1,
+  "bottom": null,
+  "features": [
+   "שפך נהר – מים זורמים ועכורים אחרי גשם"
+  ],
+  "access": null,
+  "best": "ספינינג לביניות בירדן",
+  "source": "בלוג מזולות"
+ },
+ "jordan_outlet": {
+  "fish": [],
+  "methods": [],
+  "kayak": false,
+  "videos": 0,
+  "bottom": null,
+  "features": [],
+  "access": null,
+  "best": null,
+  "source": null
+ },
+ "kursi": {
+  "fish": [
+   {
+    "species": "flathead_mullet",
+    "videos": 1
+   }
+  ],
+  "methods": [],
+  "kayak": false,
+  "videos": 1,
+  "bottom": null,
+  "features": [
+   "שפך נחל סמך (זורם בחורף)"
+  ],
+  "access": null,
+  "best": null,
+  "source": "OSM"
+ },
+ "lavnun": {
+  "fish": [
+   {
+    "species": "galilee_tilapia",
+    "videos": 2
+   },
+   {
+    "species": "flathead_mullet",
+    "videos": 1
+   }
+  ],
+  "methods": [
+   "chinese_spring"
+  ],
+  "kayak": false,
+  "videos": 2,
+  "bottom": null,
+  "features": [],
+  "access": null,
+  "best": null,
+  "source": null
+ },
+ "maagan": {
+  "fish": [],
+  "methods": [],
+  "kayak": false,
+  "videos": 0,
+  "bottom": null,
+  "features": [],
+  "access": null,
+  "best": null,
+  "source": null
+ },
+ "susita": {
+  "fish": [
+   {
+    "species": "barbels",
+    "videos": 2
+   },
+   {
+    "species": "galilee_tilapia",
+    "videos": 2
+   },
+   {
+    "species": "common_carp",
+    "videos": 2
+   },
+   {
+    "species": "silver_carp",
+    "videos": 1
+   },
+   {
+    "species": "flathead_mullet",
+    "videos": 1
+   }
+  ],
+  "methods": [
+   "float",
+   "chinese_spring",
+   "zirzur"
+  ],
+  "kayak": true,
+  "videos": 3,
+  "bottom": null,
+  "features": [],
+  "access": null,
+  "best": null,
+  "source": null
+ },
+ "tabgha": {
+  "fish": [
+   {
+    "species": "galilee_tilapia",
+    "videos": 0
+   }
+  ],
+  "methods": [],
+  "kayak": false,
+  "videos": 0,
+  "bottom": null,
+  "features": [
+   "מעיינות חמים וגופריתיים נשפכים לאגם"
+  ],
+  "access": null,
+  "best": "בחורף דגים מתקבצים במים החמים",
+  "source": "BibleWalks; FAO"
+ },
+ "tiberias_promenade": {
+  "fish": [
+   {
+    "species": "barbels",
+    "videos": 7
+   },
+   {
+    "species": "galilee_tilapia",
+    "videos": 5
+   },
+   {
+    "species": "common_carp",
+    "videos": 3
+   },
+   {
+    "species": "flathead_mullet",
+    "videos": 2
+   },
+   {
+    "species": "kinneret_bleak",
+    "videos": 1
+   }
+  ],
+  "methods": [
+   "float",
+   "zirzur",
+   "chinese_spring"
+  ],
+  "kayak": true,
+  "videos": 11,
+  "bottom": "סלעים גדולים, מים עמוקים קרוב לחוף",
+  "features": [],
+  "access": null,
+  "best": null,
+  "source": "מחקר נובמבר 2026"
+ },
+ "tzemach": {
+  "fish": [
+   {
+    "species": "galilee_tilapia",
+    "videos": 1
+   }
+  ],
+  "methods": [
+   "float"
+  ],
+  "kayak": false,
+  "videos": 3,
+  "bottom": null,
+  "features": [],
+  "access": "רמפה למים. שימוש יומי בלבד, בלי לינה",
+  "best": null,
+  "source": "וואלה 2022"
+ },
+ "tzinbari": {
+  "fish": [
+   {
+    "species": "barbels",
+    "videos": 2
+   },
+   {
+    "species": "flathead_mullet",
+    "videos": 1
+   },
+   {
+    "species": "common_carp",
+    "videos": 1
+   },
+   {
+    "species": "galilee_tilapia",
+    "videos": 1
+   }
+  ],
+  "methods": [
+   "carp_rig"
+  ],
+  "kayak": true,
+  "videos": 3,
+  "bottom": null,
+  "features": [],
+  "access": null,
+  "best": null,
+  "source": null
+ }
+}
