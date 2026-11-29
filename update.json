@@ -1,11 +1,12 @@
 {
-    "versionCode":  10,
-    "versionName":  "0.10",
+    "versionCode":  11,
+    "versionName":  "0.11",
     "apk":  "dagim.apk",
-    "dataVersion":  10,
+    "dataVersion":  11,
     "files":  [
                   "content/catch_kinneret.json",
                   "content/methods.json",
+                  "content/regulations_kinneret.json",
                   "content/species_kinneret.json",
                   "content/images/catfish.jpg",
                   "content/images/common_carp.jpg",
