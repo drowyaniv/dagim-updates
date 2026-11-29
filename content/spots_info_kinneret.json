@@ -42,6 +42,30 @@
   "best": null,
   "source": "רשות הטבע והגנים"
  },
+ "berniki": {
+  "fish": [
+   {
+    "species": "barbels",
+    "videos": 1
+   },
+   {
+    "species": "galilee_tilapia",
+    "videos": 1
+   },
+   {
+    "species": "flathead_mullet",
+    "videos": 1
+   }
+  ],
+  "methods": [],
+  "kayak": false,
+  "videos": 3,
+  "bottom": null,
+  "features": [],
+  "access": null,
+  "best": null,
+  "source": null
+ },
  "capernaum": {
   "fish": [
    {
@@ -88,19 +112,19 @@
  "ein_gev": {
   "fish": [
    {
-    "species": "flathead_mullet",
-    "videos": 1
-   },
-   {
     "species": "barbels",
     "videos": 1
    },
    {
-    "species": "galilee_tilapia",
+    "species": "common_carp",
     "videos": 1
    },
    {
-    "species": "common_carp",
+    "species": "flathead_mullet",
+    "videos": 1
+   },
+   {
+    "species": "galilee_tilapia",
     "videos": 1
    }
   ],
@@ -116,18 +140,10 @@
   "source": "שביליסט"
  },
  "ginosar": {
-  "fish": [
-   {
-    "species": "galilee_tilapia",
-    "videos": 1
-   }
-  ],
-  "methods": [
-   "zirzur",
-   "float"
-  ],
+  "fish": [],
+  "methods": [],
   "kayak": false,
-  "videos": 2,
+  "videos": 0,
   "bottom": null,
   "features": [
    "מעגן סירות"
@@ -143,15 +159,15 @@
     "videos": 4
    },
    {
+    "species": "common_carp",
+    "videos": 1
+   },
+   {
     "species": "flathead_mullet",
     "videos": 1
    },
    {
     "species": "galilee_tilapia",
-    "videos": 1
-   },
-   {
-    "species": "common_carp",
     "videos": 1
    },
    {
@@ -195,11 +211,11 @@
     "videos": 2
    },
    {
-    "species": "galilee_tilapia",
+    "species": "common_carp",
     "videos": 1
    },
    {
-    "species": "common_carp",
+    "species": "galilee_tilapia",
     "videos": 1
    }
   ],
@@ -271,6 +287,50 @@
   "best": null,
   "source": null
  },
+ "kinar": {
+  "fish": [
+   {
+    "species": "galilee_tilapia",
+    "videos": 7
+   },
+   {
+    "species": "barbels",
+    "videos": 5
+   },
+   {
+    "species": "flathead_mullet",
+    "videos": 3
+   },
+   {
+    "species": "common_carp",
+    "videos": 2
+   },
+   {
+    "species": "kinneret_bleak",
+    "videos": 2
+   },
+   {
+    "species": "catfish",
+    "videos": 1
+   },
+   {
+    "species": "redbelly_tilapia",
+    "videos": 1
+   }
+  ],
+  "methods": [
+   "zirzur",
+   "float",
+   "chinese_spring"
+  ],
+  "kayak": true,
+  "videos": 29,
+  "bottom": null,
+  "features": [],
+  "access": null,
+  "best": null,
+  "source": null
+ },
  "kursi": {
   "fish": [
    {
@@ -322,18 +382,37 @@
   "best": null,
   "source": null
  },
+ "migdal_arbel": {
+  "fish": [
+   {
+    "species": "galilee_tilapia",
+    "videos": 1
+   }
+  ],
+  "methods": [
+   "zirzur",
+   "float"
+  ],
+  "kayak": false,
+  "videos": 2,
+  "bottom": null,
+  "features": [],
+  "access": null,
+  "best": null,
+  "source": null
+ },
  "susita": {
   "fish": [
+   {
+    "species": "common_carp",
+    "videos": 2
+   },
    {
     "species": "barbels",
     "videos": 2
    },
    {
     "species": "galilee_tilapia",
-    "videos": 2
-   },
-   {
-    "species": "common_carp",
     "videos": 2
    },
    {
@@ -437,11 +516,11 @@
     "videos": 2
    },
    {
-    "species": "flathead_mullet",
+    "species": "common_carp",
     "videos": 1
    },
    {
-    "species": "common_carp",
+    "species": "flathead_mullet",
     "videos": 1
    },
    {
