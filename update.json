@@ -1,8 +1,8 @@
 {
-    "versionCode":  17,
-    "versionName":  "0.17",
+    "versionCode":  18,
+    "versionName":  "0.18",
     "apk":  "dagim.apk",
-    "dataVersion":  17,
+    "dataVersion":  18,
     "files":  [
                   "content/catch_kinneret.json",
                   "content/map_kinneret.json",
@@ -28,7 +28,7 @@
                    "content/map_kinneret.json":  "9baba0fafe70b55a9ea33fd18eba4d5fb0b63fc2450d0d4b1a29df6cf9749fec",
                    "content/methods.json":  "71a8f3fef9c6b5b36539a165344b2626258500d68533d0341bd2750e417d5807",
                    "content/regulations_kinneret.json":  "01accd21b229535e95c41d324f11828ad3f0a02d05b0ff12e3223f9aced5e36d",
-                   "content/species_kinneret.json":  "d26048f621d1f82851b10abc723dd36c71f3c84cbc43aed5d57369d1d418b925",
+                   "content/species_kinneret.json":  "14b4e14191d68ee65ad5808c6dc94c66b946f2fc388c555a66fed00213c104e0",
                    "content/spots_info_kinneret.json":  "ab149afb23b494cbc8b453c4f01659991841eb37f41128d6af909f771304c2cb",
                    "content/images/catfish.jpg":  "31feaeb6d54c9575be60136aee793106605aabbfb1586d95e5851bb6669828da",
                    "content/images/common_carp.jpg":  "ae92389456d4a40b5599e78e5501f7c39c3fb2396ef02ecfb7ea8f50050adcf5",

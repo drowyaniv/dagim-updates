@@ -23,7 +23,9 @@
       "float",
       "zirzur"
     ],
-    "minSizeCm": 22
+    "minSizeCm": 22,
+    "lwrA": 0.0204,
+    "lwrB": 3.0
   },
   {
     "id": "blue_tilapia",
@@ -49,7 +51,9 @@
       "float",
       "zirzur"
     ],
-    "minSizeCm": 20
+    "minSizeCm": 20,
+    "lwrA": 0.017,
+    "lwrB": 3.01
   },
   {
     "id": "redbelly_tilapia",
@@ -75,7 +79,9 @@
       "float",
       "zirzur"
     ],
-    "minSizeCm": null
+    "minSizeCm": null,
+    "lwrA": 0.0191,
+    "lwrB": 3.03
   },
   {
     "id": "kinneret_bleak",
@@ -99,7 +105,9 @@
     "methods": [
       "fine_float"
     ],
-    "minSizeCm": 12
+    "minSizeCm": 12,
+    "lwrA": 0.0065,
+    "lwrB": 3.1
   },
   {
     "id": "longhead_barbel",
@@ -124,7 +132,9 @@
       "zirzur",
       "chinese_spring"
     ],
-    "minSizeCm": 30
+    "minSizeCm": 30,
+    "lwrA": 0.0089,
+    "lwrB": 3.06
   },
   {
     "id": "largescale_barbel",
@@ -149,7 +159,9 @@
       "zirzur",
       "chinese_spring"
     ],
-    "minSizeCm": 30
+    "minSizeCm": 30,
+    "lwrA": 0.0123,
+    "lwrB": 3.0
   },
   {
     "id": "damascus_barbel",
@@ -174,7 +186,9 @@
       "bottom",
       "float"
     ],
-    "minSizeCm": null
+    "minSizeCm": null,
+    "lwrA": 0.0102,
+    "lwrB": 3.03
   },
   {
     "id": "catfish",
@@ -200,7 +214,9 @@
       "chinese_spring",
       "zirzur"
     ],
-    "minSizeCm": null
+    "minSizeCm": null,
+    "lwrA": 0.0063,
+    "lwrB": 3.06
   },
   {
     "id": "common_carp",
@@ -225,7 +241,9 @@
       "carp_rig",
       "chinese_spring"
     ],
-    "minSizeCm": null
+    "minSizeCm": null,
+    "lwrA": 0.0132,
+    "lwrB": 3.03
   },
   {
     "id": "silver_carp",
@@ -247,7 +265,9 @@
     "image": "images/silver_carp.jpg",
     "credit": "USFWS Mountain-Prairie Â· Public domain Â· Wikimedia Commons",
     "methods": [],
-    "minSizeCm": 80
+    "minSizeCm": 80,
+    "lwrA": 0.0107,
+    "lwrB": 3.03
   },
   {
     "id": "flathead_mullet",
@@ -272,7 +292,9 @@
       "chinese_spring",
       "float"
     ],
-    "minSizeCm": 45
+    "minSizeCm": 45,
+    "lwrA": 0.0102,
+    "lwrB": 2.97
   },
   {
     "id": "thinlip_mullet",
@@ -297,6 +319,8 @@
       "chinese_spring",
       "float"
     ],
-    "minSizeCm": 45
+    "minSizeCm": 45,
+    "lwrA": 0.0089,
+    "lwrB": 3.0
   }
 ]
