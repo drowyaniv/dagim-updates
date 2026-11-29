@@ -1,8 +1,8 @@
 {
-    "versionCode":  8,
-    "versionName":  "0.8",
+    "versionCode":  9,
+    "versionName":  "0.9",
     "apk":  "dagim.apk",
-    "dataVersion":  8,
+    "dataVersion":  9,
     "files":  [
                   "content/methods.json",
                   "content/species_kinneret.json",

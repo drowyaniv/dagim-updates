@@ -242,8 +242,8 @@
     },
     {
         "id":  "flathead_mullet",
-        "he":  "קיפון גדול-ראש",
-        "alt":  "בורי",
+        "he":  "בורי גדול-ראש",
+        "alt":  "קיפון גדול-ראש",
         "sci":  "Mugil cephalus",
         "family":  "קיפוניים",
         "origin":  "alien",
@@ -267,8 +267,8 @@
     },
     {
         "id":  "thinlip_mullet",
-        "he":  "קיפון (רמדה)",
-        "alt":  "בורי",
+        "he":  "בורי רמדה",
+        "alt":  "קיפון (Chelon ramada)",
         "sci":  "Chelon ramada",
         "family":  "קיפוניים",
         "origin":  "alien",
@@ -281,7 +281,7 @@
         "tempC":  "18–30",
         "bait":  "תערובת פיתיון על קפיץ, תירס סיליקון, פופ-אפ; ג\u0027יגים",
         "protectedNote":  null,
-        "note":  "שם עברי מדויק לאימות",
+        "note":  null,
         "image":  "images/thinlip_mullet.jpg",
         "credit":  "etrusko25 Â· CC BY 4.0 Â· Wikimedia Commons",
         "methods":  [
