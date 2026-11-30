@@ -2,7 +2,7 @@
     "versionCode":  23,
     "versionName":  "0.23",
     "apk":  "dagim.apk",
-    "dataVersion":  24,
+    "dataVersion":  25,
     "files":  [
                   "content/catch_kinneret.json",
                   "content/map_kinneret.json",
@@ -42,7 +42,7 @@
                    "content/images/redbelly_tilapia.jpg":  "280520790c6bca70624ac82ef2a73809813d97c80ca9cffc79e065e033568e4b",
                    "content/images/silver_carp.jpg":  "3ce3926369a2adb26a20274a525bbbc4ac125f49657e0055af47b4565e5b6b9f",
                    "content/images/thinlip_mullet.jpg":  "f02ca4bafd69185749948e0f50e96406884f195dfe5251fe845a4b4f8783093f",
-                   "content/models/fishid.onnx":  "19e87a319ca2f901f0bb286986459c28bcce068e7e6364c0866d11ce3dcfa898",
-                   "content/models/labels.json":  "80f7e500371f1e96dca7c9b590bfe70a8bce8aecc2c3355b21a75caa90f2d676"
+                   "content/models/fishid.onnx":  "9c37e990352a79d36d5750e8bd25cd2321bbdd6288684ed04cd1cb0d222fcf4f",
+                   "content/models/labels.json":  "1c3cee9c15a9ef13253ab19d11656f2166e0292818094ad8e416fccd92675072"
                }
 }
