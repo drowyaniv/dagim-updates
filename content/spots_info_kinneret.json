@@ -66,6 +66,17 @@
   "best": null,
   "source": null
  },
+ "bora_bora": {
+  "fish": [],
+  "methods": [],
+  "kayak": false,
+  "videos": 0,
+  "bottom": null,
+  "features": [],
+  "access": null,
+  "best": null,
+  "source": null
+ },
  "capernaum": {
   "fish": [
    {
@@ -76,6 +87,17 @@
   "methods": [],
   "kayak": false,
   "videos": 1,
+  "bottom": null,
+  "features": [],
+  "access": null,
+  "best": null,
+  "source": null
+ },
+ "dekel": {
+  "fish": [],
+  "methods": [],
+  "kayak": false,
+  "videos": 0,
   "bottom": null,
   "features": [],
   "access": null,
@@ -390,8 +412,8 @@
    }
   ],
   "methods": [
-   "zirzur",
-   "float"
+   "float",
+   "zirzur"
   ],
   "kayak": false,
   "videos": 2,
@@ -401,14 +423,36 @@
   "best": null,
   "source": null
  },
+ "recital": {
+  "fish": [],
+  "methods": [],
+  "kayak": false,
+  "videos": 0,
+  "bottom": null,
+  "features": [],
+  "access": null,
+  "best": null,
+  "source": null
+ },
+ "ron_beach": {
+  "fish": [],
+  "methods": [],
+  "kayak": false,
+  "videos": 0,
+  "bottom": null,
+  "features": [],
+  "access": null,
+  "best": null,
+  "source": null
+ },
  "susita": {
   "fish": [
    {
-    "species": "common_carp",
+    "species": "barbels",
     "videos": 2
    },
    {
-    "species": "barbels",
+    "species": "common_carp",
     "videos": 2
    },
    {
