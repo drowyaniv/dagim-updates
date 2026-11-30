@@ -267,7 +267,12 @@
     ],
     "minSizeCm": null,
     "lwrA": 0.0132,
-    "lwrB": 3.03
+    "lwrB": 3.03,
+    "myPhotos": [
+      "images/mine/img_20210908_150730.jpg",
+      "images/mine/img_20210908_150921.jpg",
+      "images/mine/img_20191223_160101.jpg"
+    ]
   },
   {
     "id": "silver_carp",

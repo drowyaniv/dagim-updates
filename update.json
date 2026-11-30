@@ -1,8 +1,8 @@
 {
-    "versionCode":  34,
-    "versionName":  "0.34",
+    "versionCode":  35,
+    "versionName":  "0.35",
     "apk":  "dagim.apk",
-    "dataVersion":  37,
+    "dataVersion":  38,
     "files":  [
                   "content/catch_kinneret.json",
                   "content/map_kinneret.json",
@@ -33,6 +33,9 @@
                   "content/images/sailfin_catfish.jpg",
                   "content/images/silver_carp.jpg",
                   "content/images/thinlip_mullet.jpg",
+                  "content/images/mine/img_20191223_160101.jpg",
+                  "content/images/mine/img_20210908_150730.jpg",
+                  "content/images/mine/img_20210908_150921.jpg",
                   "content/models/fishid.onnx",
                   "content/models/labels.json"
               ],
@@ -42,7 +45,7 @@
                    "content/map_north.json":  "2989bc84ff2cad3e0c0ddc40560d2540f1de912398b67a4c265fd5905cec1aef",
                    "content/methods.json":  "92a75cbca2b0d3bdd27f054e72ead8bfaa28ba0230ca86d37de1d921bb7dc6fa",
                    "content/regulations_kinneret.json":  "01accd21b229535e95c41d324f11828ad3f0a02d05b0ff12e3223f9aced5e36d",
-                   "content/species_kinneret.json":  "252651c9f950ffcb45420b7f26ca940b0373331f694d0285e680c4f652826d74",
+                   "content/species_kinneret.json":  "6b491e34de239b36d3a13eb703de56b7b602fe8a1755fb988f0ecb83fd5a3ff8",
                    "content/species_north.json":  "d94718aa69142e514038b058b2c3ba49c5a460fff712f236847c9fd7214c4e6d",
                    "content/spots_info_kinneret.json":  "123f5db1256de0ff166fb4213c9a940a44f1c0a54409a1b6482d7f7a18665088",
                    "content/images/blue_tilapia.jpg":  "180432805755cbea8e9a9aae961941a8dc3b7d6b30bb90ee8d9107c6bead0e8f",
@@ -66,6 +69,9 @@
                    "content/images/sailfin_catfish.jpg":  "ea6547bc2c06714d0e92f028d6341efd0f1aebf5a942be91b239f56283d9c100",
                    "content/images/silver_carp.jpg":  "3ce3926369a2adb26a20274a525bbbc4ac125f49657e0055af47b4565e5b6b9f",
                    "content/images/thinlip_mullet.jpg":  "f02ca4bafd69185749948e0f50e96406884f195dfe5251fe845a4b4f8783093f",
+                   "content/images/mine/img_20191223_160101.jpg":  "4c56cc3fbe6663cc44aabe54eec74d5ff19d8b56397a8422279078b0949786b9",
+                   "content/images/mine/img_20210908_150730.jpg":  "1907ea897009a721b1cdbb34803e21790cc175625dca2b731c07f5502c33df50",
+                   "content/images/mine/img_20210908_150921.jpg":  "a6317307e5e03a5fb17fb7a57de0d7c8c5bada3fec198e2a4ed94617edcaf8ba",
                    "content/models/fishid.onnx":  "9c37e990352a79d36d5750e8bd25cd2321bbdd6288684ed04cd1cb0d222fcf4f",
                    "content/models/labels.json":  "1c3cee9c15a9ef13253ab19d11656f2166e0292818094ad8e416fccd92675072"
                }
