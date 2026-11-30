@@ -1,7 +1,7 @@
 [
   {
     "id": "jordan_garra",
-    "he": "עגלסת הירדן",
+    "he": "עגולסת הירדן",
     "alt": "גרה",
     "sci": "Garra jordanica",
     "family": "קרפיוניים",
@@ -17,8 +17,8 @@
     "protectedNote": "אם נתפס – לשחרר.",
     "note": "דג קטן של נחלים ומעיינות – לא דג לדייג. רבים מדגי הנחלים המקומיים מוגנים; אם נתפס בטעות, לשחרר.",
     "methods": [],
-    "image": null,
-    "credit": null,
+    "image": "images/jordan_garra.jpg",
+    "credit": "sb610 · iNaturalist · CC BY-NC 4.0 · https://www.inaturalist.org/observations/390808012",
     "minSizeCm": null,
     "lwrA": null,
     "lwrB": null
@@ -64,8 +64,8 @@
     "protectedNote": "מין נדיר – לשחרר.",
     "note": "דג קטן של נחלים ומעיינות – לא דג לדייג. רבים מדגי הנחלים המקומיים מוגנים; אם נתפס בטעות, לשחרר.",
     "methods": [],
-    "image": null,
-    "credit": null,
+    "image": "images/galilee_minnow.jpg",
+    "credit": "A. Subb (1968), Goren & Feldstein-Farkash 2025, ZooKeys 1249: 303-315, Fig. 1 · CC BY 4.0 · https://doi.org/10.3897/zookeys.1249.154110",
     "alt": null,
     "minSizeCm": null,
     "lwrA": null,

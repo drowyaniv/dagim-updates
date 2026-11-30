@@ -72,8 +72,8 @@
     "bait": null,
     "protectedNote": "מין פגיע – אם נתפס בטעות, לשחרר מיד.",
     "note": "דגיג קטן, לא דג לדייג. חי בכנרת, בירדן ובמעיינות עמק בית שאן.",
-    "image": null,
-    "credit": null,
+    "image": "images/jordan_mouthbrooder.jpg",
+    "credit": "ZFMK (Leibniz Institute for the Analysis of Biodiversity Change) · FSJF 2733 · CC BY-SA 4.0 · https://www.gbif.org (Astatotilapia flaviijosephi)",
     "methods": [],
     "minSizeCm": null,
     "lwrA": 0.0141,
@@ -124,8 +124,8 @@
     "bait": "בצק או לחם על קרס קטן",
     "protectedNote": null,
     "note": "הצלחת הרבייה תלויה במפלס הכנרת",
-    "image": null,
-    "credit": null,
+    "image": "images/kinneret_bleak.jpg",
+    "credit": "hoyasmeg · Flickr · CC BY 2.0 · https://www.flickr.com/photos/62126383@N00/507938040",
     "methods": [
       "fine_float"
     ],
