@@ -2,7 +2,7 @@
     "versionCode":  53,
     "versionName":  "0.53",
     "apk":  "dagim.apk",
-    "dataVersion":  67,
+    "dataVersion":  68,
     "files":  [
                   "content/catch_kinneret.json",
                   "content/map_kinneret.json",
@@ -101,7 +101,7 @@
     "hashes":  {
                    "content/catch_kinneret.json":  "45eeb71ee5251db377bcb9b2922960788d60bbb482376c8950d653336315f246",
                    "content/map_kinneret.json":  "42df42423083edfae9540629750b582aaf93edb3e8bcb1a2b82972e244d1a92d",
-                   "content/map_north.json":  "f0e55cef44f91082feed448510293f74979db0babfa2054614f2521f56f9d89e",
+                   "content/map_north.json":  "5edb1839c4bf4c5f9cf71a5c11e16fa7fc03d2995b115b078b8a2f95f58ac87d",
                    "content/methods.json":  "1fae4e368ddd50ce1edcfff7fb9e01fe7bf0f9a92d5f877c8a0d54a89745fa32",
                    "content/regulations_kinneret.json":  "01accd21b229535e95c41d324f11828ad3f0a02d05b0ff12e3223f9aced5e36d",
                    "content/species_kinneret.json":  "6b491e34de239b36d3a13eb703de56b7b602fe8a1755fb988f0ecb83fd5a3ff8",
