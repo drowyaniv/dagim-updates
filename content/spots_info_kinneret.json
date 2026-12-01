@@ -190,19 +190,19 @@
  "ein_gev": {
   "fish": [
    {
-    "species": "barbels",
-    "videos": 1
-   },
-   {
-    "species": "common_carp",
-    "videos": 1
-   },
-   {
     "species": "flathead_mullet",
     "videos": 1
    },
    {
     "species": "galilee_tilapia",
+    "videos": 1
+   },
+   {
+    "species": "barbels",
+    "videos": 1
+   },
+   {
+    "species": "common_carp",
     "videos": 1
    }
   ],
@@ -219,6 +219,17 @@
   "access": "נקודת יציאה לימי דייג בסירה",
   "best": "זרזור קל מהסלעים בבוקר",
   "source": "שביליסט; סרטון PwZiqpLpogU"
+ },
+ "fishermen_pier": {
+  "fish": [],
+  "methods": [],
+  "kayak": false,
+  "videos": 0,
+  "bottom": null,
+  "features": [],
+  "access": null,
+  "best": null,
+  "source": null
  },
  "ginosar": {
   "fish": [],
@@ -240,15 +251,15 @@
     "videos": 4
    },
    {
-    "species": "common_carp",
-    "videos": 1
-   },
-   {
     "species": "flathead_mullet",
     "videos": 1
    },
    {
     "species": "galilee_tilapia",
+    "videos": 1
+   },
+   {
+    "species": "common_carp",
     "videos": 1
    },
    {
@@ -281,6 +292,17 @@
   "best": "דירוג נפתלי לבורי: מקום 2 (עם חוף דוגית)",
   "source": "ערוץ נפתלי"
  },
+ "haela": {
+  "fish": [],
+  "methods": [],
+  "kayak": false,
+  "videos": 0,
+  "bottom": null,
+  "features": [],
+  "access": null,
+  "best": null,
+  "source": null
+ },
  "halukim": {
   "fish": [
    {
@@ -308,11 +330,11 @@
     "videos": 2
    },
    {
-    "species": "common_carp",
+    "species": "galilee_tilapia",
     "videos": 1
    },
    {
-    "species": "galilee_tilapia",
+    "species": "common_carp",
     "videos": 1
    }
   ],
@@ -487,8 +509,8 @@
    }
   ],
   "methods": [
-   "zirzur",
-   "float"
+   "float",
+   "zirzur"
   ],
   "kayak": false,
   "videos": 2,
@@ -520,6 +542,17 @@
   "best": null,
   "source": null
  },
+ "sapirit": {
+  "fish": [],
+  "methods": [],
+  "kayak": false,
+  "videos": 0,
+  "bottom": null,
+  "features": [],
+  "access": null,
+  "best": null,
+  "source": null
+ },
  "setai": {
   "fish": [
    {
@@ -535,6 +568,39 @@
   "access": null,
   "best": "דירוג נפתלי לבורי: מקום 3 (עם חוף כינר)",
   "source": "ערוץ נפתלי"
+ },
+ "shahaf": {
+  "fish": [],
+  "methods": [],
+  "kayak": false,
+  "videos": 0,
+  "bottom": null,
+  "features": [],
+  "access": null,
+  "best": null,
+  "source": null
+ },
+ "shikmim": {
+  "fish": [],
+  "methods": [],
+  "kayak": false,
+  "videos": 0,
+  "bottom": null,
+  "features": [],
+  "access": null,
+  "best": null,
+  "source": null
+ },
+ "shitim": {
+  "fish": [],
+  "methods": [],
+  "kayak": false,
+  "videos": 0,
+  "bottom": null,
+  "features": [],
+  "access": null,
+  "best": null,
+  "source": null
  },
  "shizaf": {
   "fish": [
@@ -555,15 +621,15 @@
  "susita": {
   "fish": [
    {
+    "species": "galilee_tilapia",
+    "videos": 2
+   },
+   {
     "species": "barbels",
     "videos": 2
    },
    {
     "species": "common_carp",
-    "videos": 2
-   },
-   {
-    "species": "galilee_tilapia",
     "videos": 2
    },
    {
@@ -668,6 +734,17 @@
   "best": "ספינינג בבוקר; זירזור ליד המסלעה, שם המים עמוקים יותר",
   "source": "נפתלי: יוטיוב ZMdLFJXtbIk, אינסטגרם DaCUVA9NrUE"
  },
+ "tzalon": {
+  "fish": [],
+  "methods": [],
+  "kayak": false,
+  "videos": 0,
+  "bottom": null,
+  "features": [],
+  "access": null,
+  "best": null,
+  "source": null
+ },
  "tzaltzal": {
   "fish": [],
   "methods": [],
@@ -704,11 +781,11 @@
     "videos": 2
    },
    {
-    "species": "common_carp",
+    "species": "flathead_mullet",
     "videos": 1
    },
    {
-    "species": "flathead_mullet",
+    "species": "common_carp",
     "videos": 1
    },
    {
