@@ -26,8 +26,8 @@
   "bottom": "סלעי בזלת וחול",
   "features": [],
   "access": null,
-  "best": null,
-  "source": "וואלה 2022"
+  "best": "דירוג נפתלי לבורי: מקום 4 (עם חוף כורסי)",
+  "source": "וואלה 2022; ערוץ נפתלי"
  },
  "ashlim": {
   "fish": [],
@@ -149,21 +149,21 @@
   "bottom": null,
   "features": [],
   "access": null,
-  "best": null,
-  "source": null
+  "best": "דירוג נפתלי לבורי: מקום 2 (עם חוף גולן)",
+  "source": "ערוץ נפתלי"
  },
  "ein_gev": {
   "fish": [
+   {
+    "species": "common_carp",
+    "videos": 1
+   },
    {
     "species": "flathead_mullet",
     "videos": 1
    },
    {
     "species": "galilee_tilapia",
-    "videos": 1
-   },
-   {
-    "species": "common_carp",
     "videos": 1
    },
    {
@@ -202,15 +202,15 @@
     "videos": 4
    },
    {
+    "species": "common_carp",
+    "videos": 1
+   },
+   {
     "species": "flathead_mullet",
     "videos": 1
    },
    {
     "species": "galilee_tilapia",
-    "videos": 1
-   },
-   {
-    "species": "common_carp",
     "videos": 1
    },
    {
@@ -240,8 +240,8 @@
   "bottom": null,
   "features": [],
   "access": null,
-  "best": null,
-  "source": null
+  "best": "דירוג נפתלי לבורי: מקום 2 (עם חוף דוגית)",
+  "source": "ערוץ נפתלי"
  },
  "halukim": {
   "fish": [
@@ -270,11 +270,11 @@
     "videos": 2
    },
    {
-    "species": "galilee_tilapia",
+    "species": "common_carp",
     "videos": 1
    },
    {
-    "species": "common_carp",
+    "species": "galilee_tilapia",
     "videos": 1
    }
   ],
@@ -387,8 +387,8 @@
   "bottom": null,
   "features": [],
   "access": null,
-  "best": null,
-  "source": null
+  "best": "דירוג נפתלי לבורי: מקום 3 (עם חוף סטאי)",
+  "source": "ערוץ נפתלי"
  },
  "kursi": {
   "fish": [
@@ -405,8 +405,8 @@
    "שפך נחל סמך (זורם בחורף)"
   ],
   "access": null,
-  "best": null,
-  "source": "OSM"
+  "best": "דירוג נפתלי לבורי: מקום 4 (עם חוף אמנון)",
+  "source": "OSM; ערוץ נפתלי"
  },
  "lavnun": {
   "fish": [
@@ -449,8 +449,8 @@
    }
   ],
   "methods": [
-   "zirzur",
-   "float"
+   "float",
+   "zirzur"
   ],
   "kayak": false,
   "videos": 2,
@@ -482,14 +482,46 @@
   "best": null,
   "source": null
  },
+ "setai": {
+  "fish": [
+   {
+    "species": "flathead_mullet",
+    "videos": 0
+   }
+  ],
+  "methods": [],
+  "kayak": false,
+  "videos": 0,
+  "bottom": null,
+  "features": [],
+  "access": null,
+  "best": "דירוג נפתלי לבורי: מקום 3 (עם חוף כינר)",
+  "source": "ערוץ נפתלי"
+ },
+ "shizaf": {
+  "fish": [
+   {
+    "species": "flathead_mullet",
+    "videos": 1
+   }
+  ],
+  "methods": [],
+  "kayak": false,
+  "videos": 1,
+  "bottom": null,
+  "features": [],
+  "access": null,
+  "best": "דירוג נפתלי לבורי: מקום 1",
+  "source": "ערוץ נפתלי"
+ },
  "susita": {
   "fish": [
    {
-    "species": "galilee_tilapia",
+    "species": "common_carp",
     "videos": 2
    },
    {
-    "species": "common_carp",
+    "species": "galilee_tilapia",
     "videos": 2
    },
    {
@@ -507,8 +539,8 @@
   ],
   "methods": [
    "float",
-   "zirzur",
-   "chinese_spring"
+   "chinese_spring",
+   "zirzur"
   ],
   "kayak": true,
   "videos": 3,
@@ -572,6 +604,31 @@
   "best": null,
   "source": "מחקר נובמבר 2026"
  },
+ "tiberias_south_wall": {
+  "fish": [
+   {
+    "species": "galilee_tilapia",
+    "videos": 0
+   },
+   {
+    "species": "barbels",
+    "videos": 0
+   }
+  ],
+  "methods": [
+   "zirzur"
+  ],
+  "kayak": false,
+  "videos": 0,
+  "bottom": null,
+  "features": [
+   "מגדל החומה העתיקה במים",
+   "משטח בטון ועמוד עגינה"
+  ],
+  "access": "שביל לאורך החומה מהחניה ליד מלון לאונרדו פלאזה",
+  "best": "ספינינג בשעות הבוקר",
+  "source": "ערוץ נפתלי (ZMdLFJXtbIk)"
+ },
  "tzaltzal": {
   "fish": [],
   "methods": [],
@@ -608,11 +665,11 @@
     "videos": 2
    },
    {
-    "species": "flathead_mullet",
+    "species": "common_carp",
     "videos": 1
    },
    {
-    "species": "common_carp",
+    "species": "flathead_mullet",
     "videos": 1
    },
    {
