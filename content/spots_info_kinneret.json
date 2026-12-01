@@ -29,6 +29,17 @@
   "best": null,
   "source": "וואלה 2022"
  },
+ "ashlim": {
+  "fish": [],
+  "methods": [],
+  "kayak": false,
+  "videos": 0,
+  "bottom": null,
+  "features": [],
+  "access": null,
+  "best": null,
+  "source": null
+ },
  "beit_tsaida": {
   "fish": [],
   "methods": [],
@@ -45,11 +56,11 @@
  "berniki": {
   "fish": [
    {
-    "species": "barbels",
+    "species": "galilee_tilapia",
     "videos": 1
    },
    {
-    "species": "galilee_tilapia",
+    "species": "barbels",
     "videos": 1
    },
    {
@@ -82,16 +93,26 @@
    {
     "species": "barbels",
     "videos": 1
+   },
+   {
+    "species": "catfish",
+    "videos": 0
+   },
+   {
+    "species": "galilee_tilapia",
+    "videos": 0
    }
   ],
   "methods": [],
   "kayak": false,
   "videos": 1,
   "bottom": null,
-  "features": [],
+  "features": [
+   "מזח ליד הכנסייה"
+  ],
   "access": null,
-  "best": null,
-  "source": null
+  "best": "נראו שפמנונים גדולים ולהקות מושטים ליד המזח",
+  "source": "פורום תפוז"
  },
  "dekel": {
   "fish": [],
@@ -119,12 +140,12 @@
   "fish": [
    {
     "species": "flathead_mullet",
-    "videos": 2
+    "videos": 1
    }
   ],
   "methods": [],
   "kayak": false,
-  "videos": 2,
+  "videos": 1,
   "bottom": null,
   "features": [],
   "access": null,
@@ -134,7 +155,11 @@
  "ein_gev": {
   "fish": [
    {
-    "species": "barbels",
+    "species": "flathead_mullet",
+    "videos": 1
+   },
+   {
+    "species": "galilee_tilapia",
     "videos": 1
    },
    {
@@ -142,11 +167,7 @@
     "videos": 1
    },
    {
-    "species": "flathead_mullet",
-    "videos": 1
-   },
-   {
-    "species": "galilee_tilapia",
+    "species": "barbels",
     "videos": 1
    }
   ],
@@ -181,15 +202,15 @@
     "videos": 4
    },
    {
-    "species": "common_carp",
-    "videos": 1
-   },
-   {
     "species": "flathead_mullet",
     "videos": 1
    },
    {
     "species": "galilee_tilapia",
+    "videos": 1
+   },
+   {
+    "species": "common_carp",
     "videos": 1
    },
    {
@@ -206,14 +227,30 @@
   "best": null,
   "source": "וואלה 2022"
  },
+ "golan_beach": {
+  "fish": [
+   {
+    "species": "flathead_mullet",
+    "videos": 1
+   }
+  ],
+  "methods": [],
+  "kayak": false,
+  "videos": 1,
+  "bottom": null,
+  "features": [],
+  "access": null,
+  "best": null,
+  "source": null
+ },
  "halukim": {
   "fish": [
    {
-    "species": "barbels",
+    "species": "galilee_tilapia",
     "videos": 1
    },
    {
-    "species": "galilee_tilapia",
+    "species": "barbels",
     "videos": 1
    }
   ],
@@ -233,11 +270,11 @@
     "videos": 2
    },
    {
-    "species": "common_carp",
+    "species": "galilee_tilapia",
     "videos": 1
    },
    {
-    "species": "galilee_tilapia",
+    "species": "common_carp",
     "videos": 1
    }
   ],
@@ -412,8 +449,8 @@
    }
   ],
   "methods": [
-   "float",
-   "zirzur"
+   "zirzur",
+   "float"
   ],
   "kayak": false,
   "videos": 2,
@@ -448,7 +485,7 @@
  "susita": {
   "fish": [
    {
-    "species": "barbels",
+    "species": "galilee_tilapia",
     "videos": 2
    },
    {
@@ -456,7 +493,7 @@
     "videos": 2
    },
    {
-    "species": "galilee_tilapia",
+    "species": "barbels",
     "videos": 2
    },
    {
@@ -470,8 +507,8 @@
   ],
   "methods": [
    "float",
-   "chinese_spring",
-   "zirzur"
+   "zirzur",
+   "chinese_spring"
   ],
   "kayak": true,
   "videos": 3,
@@ -535,6 +572,17 @@
   "best": null,
   "source": "מחקר נובמבר 2026"
  },
+ "tzaltzal": {
+  "fish": [],
+  "methods": [],
+  "kayak": false,
+  "videos": 0,
+  "bottom": null,
+  "features": [],
+  "access": null,
+  "best": null,
+  "source": null
+ },
  "tzemach": {
   "fish": [
    {
@@ -560,11 +608,11 @@
     "videos": 2
    },
    {
-    "species": "common_carp",
+    "species": "flathead_mullet",
     "videos": 1
    },
    {
-    "species": "flathead_mullet",
+    "species": "common_carp",
     "videos": 1
    },
    {
