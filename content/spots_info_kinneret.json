@@ -56,11 +56,11 @@
  "berniki": {
   "fish": [
    {
-    "species": "galilee_tilapia",
+    "species": "barbels",
     "videos": 1
    },
    {
-    "species": "barbels",
+    "species": "galilee_tilapia",
     "videos": 1
    },
    {
@@ -190,11 +190,7 @@
  "ein_gev": {
   "fish": [
    {
-    "species": "galilee_tilapia",
-    "videos": 1
-   },
-   {
-    "species": "flathead_mullet",
+    "species": "barbels",
     "videos": 1
    },
    {
@@ -202,7 +198,11 @@
     "videos": 1
    },
    {
-    "species": "barbels",
+    "species": "flathead_mullet",
+    "videos": 1
+   },
+   {
+    "species": "galilee_tilapia",
     "videos": 1
    }
   ],
@@ -240,7 +240,7 @@
     "videos": 4
    },
    {
-    "species": "galilee_tilapia",
+    "species": "common_carp",
     "videos": 1
    },
    {
@@ -248,7 +248,7 @@
     "videos": 1
    },
    {
-    "species": "common_carp",
+    "species": "galilee_tilapia",
     "videos": 1
    },
    {
@@ -284,11 +284,11 @@
  "halukim": {
   "fish": [
    {
-    "species": "galilee_tilapia",
+    "species": "barbels",
     "videos": 1
    },
    {
-    "species": "barbels",
+    "species": "galilee_tilapia",
     "videos": 1
    }
   ],
@@ -308,11 +308,11 @@
     "videos": 2
    },
    {
-    "species": "galilee_tilapia",
+    "species": "common_carp",
     "videos": 1
    },
    {
-    "species": "common_carp",
+    "species": "galilee_tilapia",
     "videos": 1
    }
   ],
@@ -555,7 +555,7 @@
  "susita": {
   "fish": [
    {
-    "species": "galilee_tilapia",
+    "species": "barbels",
     "videos": 2
    },
    {
@@ -563,7 +563,7 @@
     "videos": 2
    },
    {
-    "species": "barbels",
+    "species": "galilee_tilapia",
     "videos": 2
    },
    {
@@ -577,8 +577,8 @@
   ],
   "methods": [
    "float",
-   "chinese_spring",
-   "zirzur"
+   "zirzur",
+   "chinese_spring"
   ],
   "kayak": true,
   "videos": 3,
@@ -704,11 +704,11 @@
     "videos": 2
    },
    {
-    "species": "flathead_mullet",
+    "species": "common_carp",
     "videos": 1
    },
    {
-    "species": "common_carp",
+    "species": "flathead_mullet",
     "videos": 1
    },
    {
@@ -726,5 +726,28 @@
   "access": null,
   "best": null,
   "source": null
+ },
+ "yamka": {
+  "fish": [
+   {
+    "species": "barbels",
+    "videos": 0
+   },
+   {
+    "species": "galilee_tilapia",
+    "videos": 0
+   }
+  ],
+  "methods": [],
+  "kayak": false,
+  "videos": 0,
+  "bottom": null,
+  "features": [
+   "מעיין נשפך לאגם",
+   "צמחייה ובריכות לאורך החוף"
+  ],
+  "access": null,
+  "best": null,
+  "source": "סקירת נקודות דייג, יוטיוב nxYL_GXexao"
  }
 }
