@@ -56,11 +56,11 @@
  "berniki": {
   "fish": [
    {
-    "species": "barbels",
+    "species": "galilee_tilapia",
     "videos": 1
    },
    {
-    "species": "galilee_tilapia",
+    "species": "barbels",
     "videos": 1
    },
    {
@@ -198,11 +198,11 @@
     "videos": 1
    },
    {
-    "species": "barbels",
+    "species": "common_carp",
     "videos": 1
    },
    {
-    "species": "common_carp",
+    "species": "barbels",
     "videos": 1
    }
   ],
@@ -306,11 +306,11 @@
  "halukim": {
   "fish": [
    {
-    "species": "barbels",
+    "species": "galilee_tilapia",
     "videos": 1
    },
    {
-    "species": "galilee_tilapia",
+    "species": "barbels",
     "videos": 1
    }
   ],
@@ -509,8 +509,8 @@
    }
   ],
   "methods": [
-   "float",
-   "zirzur"
+   "zirzur",
+   "float"
   ],
   "kayak": false,
   "videos": 2,
@@ -625,11 +625,11 @@
     "videos": 2
    },
    {
-    "species": "barbels",
+    "species": "common_carp",
     "videos": 2
    },
    {
-    "species": "common_carp",
+    "species": "barbels",
     "videos": 2
    },
    {
