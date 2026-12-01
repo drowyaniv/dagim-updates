@@ -2,7 +2,7 @@
     "versionCode":  36,
     "versionName":  "0.36",
     "apk":  "dagim.apk",
-    "dataVersion":  44,
+    "dataVersion":  45,
     "files":  [
                   "content/catch_kinneret.json",
                   "content/map_kinneret.json",
@@ -42,8 +42,8 @@
     "hashes":  {
                    "content/catch_kinneret.json":  "45eeb71ee5251db377bcb9b2922960788d60bbb482376c8950d653336315f246",
                    "content/map_kinneret.json":  "7ba34816346465082c533864bb29f81e12edc325cfb2b615f09cb566ee38f8d7",
-                   "content/map_north.json":  "57d4f10832312ef21e42225cdb0a72b94270e8c0b21031d8ea7f4c11c70a9922",
-                   "content/methods.json":  "f7c8e158d88abafda7ff369861c02a657539b29db1101146e0442553ae235354",
+                   "content/map_north.json":  "c5de7afea7edea3646630ca432087f0fd48966d118d0a0ed87c6b616bec56ddb",
+                   "content/methods.json":  "1d57abe4b3896e94a1f56f9be5fbb3c8904ea2fec1017003eb5c6f6e88d5b06e",
                    "content/regulations_kinneret.json":  "01accd21b229535e95c41d324f11828ad3f0a02d05b0ff12e3223f9aced5e36d",
                    "content/species_kinneret.json":  "6b491e34de239b36d3a13eb703de56b7b602fe8a1755fb988f0ecb83fd5a3ff8",
                    "content/species_north.json":  "d94718aa69142e514038b058b2c3ba49c5a460fff712f236847c9fd7214c4e6d",
