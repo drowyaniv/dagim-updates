@@ -88,6 +88,31 @@
   "best": null,
   "source": null
  },
+ "cambio_beach": {
+  "fish": [
+   {
+    "species": "barbels",
+    "videos": 0
+   },
+   {
+    "species": "galilee_tilapia",
+    "videos": 0
+   }
+  ],
+  "methods": [
+   "zirzur"
+  ],
+  "kayak": false,
+  "videos": 0,
+  "bottom": "רדוד בהתחלה, מסלעה עמוקה בהמשך",
+  "features": [
+   "מדשאה וטיילת",
+   "מסלעה"
+  ],
+  "access": "בוויז: חמי טבריה או אולם קמביו. חניה בתשלום של האולם, או חניון ענק בחינם מימין",
+  "best": "זירזור מהמסלעה",
+  "source": "נפתלי, אינסטגרם (DaSKYQWNb7i)"
+ },
  "capernaum": {
   "fish": [
    {
@@ -127,10 +152,13 @@
   "kayak": false,
   "videos": 0,
   "bottom": "סלעי בזלת",
-  "features": [],
-  "access": null,
-  "best": "זרזור מהסלעים לפני השקיעה",
-  "source": "סרטון PwZiqpLpogU"
+  "features": [
+   "מזח הדייגים – מזח גדול לזירזור",
+   "טיילת חדשה ועצי צל"
+  ],
+  "access": "חניון חוף הדקל – חניון ענק בחינם, ליד מזח הדייגים",
+  "best": "זרזור מהסלעים ומהמזח לפני השקיעה",
+  "source": "סרטון PwZiqpLpogU; נפתלי, אינסטגרם (Dah15izO83r)"
  },
  "duga": {
   "fish": [],
@@ -459,8 +487,8 @@
    }
   ],
   "methods": [
-   "float",
-   "zirzur"
+   "zirzur",
+   "float"
   ],
   "kayak": false,
   "videos": 2,
@@ -549,8 +577,8 @@
   ],
   "methods": [
    "float",
-   "zirzur",
-   "chinese_spring"
+   "chinese_spring",
+   "zirzur"
   ],
   "kayak": true,
   "videos": 3,
@@ -630,14 +658,15 @@
   ],
   "kayak": false,
   "videos": 0,
-  "bottom": null,
+  "bottom": "חלוקים וחול, ירידה מתונה",
   "features": [
    "מגדל החומה העתיקה במים",
-   "משטח בטון ועמוד עגינה"
+   "משטח בטון ועמוד עגינה",
+   "מסלעה בצד ימין של החוף"
   ],
-  "access": "שביל לאורך החומה מהחניה ליד מלון לאונרדו פלאזה",
-  "best": "ספינינג בשעות הבוקר",
-  "source": "ערוץ נפתלי (ZMdLFJXtbIk)"
+  "access": "החניון הגדול בתשלום ליד לאונרדו פלאזה; יוצאים לשביל בין העצים, שמאלה עד הסוף, ימינה 5 מדרגות ושמאלה בשביל צר",
+  "best": "ספינינג בבוקר; זירזור ליד המסלעה, שם המים עמוקים יותר",
+  "source": "נפתלי: יוטיוב ZMdLFJXtbIk, אינסטגרם DaCUVA9NrUE"
  },
  "tzaltzal": {
   "fish": [],
