@@ -56,11 +56,11 @@
  "berniki": {
   "fish": [
    {
-    "species": "barbels",
+    "species": "galilee_tilapia",
     "videos": 1
    },
    {
-    "species": "galilee_tilapia",
+    "species": "barbels",
     "videos": 1
    },
    {
@@ -190,19 +190,19 @@
  "ein_gev": {
   "fish": [
    {
-    "species": "barbels",
-    "videos": 1
-   },
-   {
-    "species": "flathead_mullet",
-    "videos": 1
-   },
-   {
     "species": "galilee_tilapia",
     "videos": 1
    },
    {
     "species": "common_carp",
+    "videos": 1
+   },
+   {
+    "species": "barbels",
+    "videos": 1
+   },
+   {
+    "species": "flathead_mullet",
     "videos": 1
    }
   ],
@@ -251,15 +251,15 @@
     "videos": 4
    },
    {
-    "species": "flathead_mullet",
-    "videos": 1
-   },
-   {
     "species": "galilee_tilapia",
     "videos": 1
    },
    {
     "species": "common_carp",
+    "videos": 1
+   },
+   {
+    "species": "flathead_mullet",
     "videos": 1
    },
    {
@@ -306,11 +306,11 @@
  "halukim": {
   "fish": [
    {
-    "species": "barbels",
+    "species": "galilee_tilapia",
     "videos": 1
    },
    {
-    "species": "galilee_tilapia",
+    "species": "barbels",
     "videos": 1
    }
   ],
@@ -621,15 +621,15 @@
  "susita": {
   "fish": [
    {
-    "species": "barbels",
-    "videos": 2
-   },
-   {
     "species": "galilee_tilapia",
     "videos": 2
    },
    {
     "species": "common_carp",
+    "videos": 2
+   },
+   {
+    "species": "barbels",
     "videos": 2
    },
    {
@@ -792,11 +792,11 @@
     "videos": 2
    },
    {
-    "species": "flathead_mullet",
+    "species": "common_carp",
     "videos": 1
    },
    {
-    "species": "common_carp",
+    "species": "flathead_mullet",
     "videos": 1
    },
    {
