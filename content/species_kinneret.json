@@ -124,8 +124,8 @@
     "bait": "בצק או לחם על קרס קטן",
     "protectedNote": null,
     "note": "הצלחת הרבייה תלויה במפלס הכנרת",
-    "image": null,
-    "credit": null,
+    "image": "images/kinneret_bleak.jpg",
+    "credit": "איור AI (לא צילום) – נוצר לאפליקציה",
     "methods": [
       "fine_float"
     ],
@@ -151,7 +151,7 @@
     "protectedNote": null,
     "note": "דג חורף מובהק",
     "image": "images/longhead_barbel.jpg",
-    "credit": "Borkenhagen K, Krupp F · iNaturalist · CC BY",
+    "credit": "איור AI (לא צילום) – נוצר לאפליקציה",
     "methods": [
       "zirzur",
       "chinese_spring"
