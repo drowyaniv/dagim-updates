@@ -56,11 +56,11 @@
  "berniki": {
   "fish": [
    {
-    "species": "galilee_tilapia",
+    "species": "barbels",
     "videos": 1
    },
    {
-    "species": "barbels",
+    "species": "galilee_tilapia",
     "videos": 1
    },
    {
@@ -190,15 +190,15 @@
  "ein_gev": {
   "fish": [
    {
+    "species": "barbels",
+    "videos": 1
+   },
+   {
     "species": "galilee_tilapia",
     "videos": 1
    },
    {
     "species": "flathead_mullet",
-    "videos": 1
-   },
-   {
-    "species": "barbels",
     "videos": 1
    },
    {
@@ -306,11 +306,11 @@
  "halukim": {
   "fish": [
    {
-    "species": "galilee_tilapia",
+    "species": "barbels",
     "videos": 1
    },
    {
-    "species": "barbels",
+    "species": "galilee_tilapia",
     "videos": 1
    }
   ],
@@ -502,8 +502,8 @@
    }
   ],
   "methods": [
-   "zirzur",
-   "float"
+   "float",
+   "zirzur"
   ],
   "kayak": false,
   "videos": 2,
@@ -614,11 +614,11 @@
  "susita": {
   "fish": [
    {
-    "species": "galilee_tilapia",
+    "species": "barbels",
     "videos": 2
    },
    {
-    "species": "barbels",
+    "species": "galilee_tilapia",
     "videos": 2
    },
    {
@@ -636,8 +636,8 @@
   ],
   "methods": [
    "float",
-   "chinese_spring",
-   "zirzur"
+   "zirzur",
+   "chinese_spring"
   ],
   "kayak": true,
   "videos": 3,
