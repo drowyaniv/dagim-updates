@@ -56,11 +56,11 @@
  "berniki": {
   "fish": [
    {
-    "species": "barbels",
+    "species": "galilee_tilapia",
     "videos": 1
    },
    {
-    "species": "galilee_tilapia",
+    "species": "barbels",
     "videos": 1
    },
    {
@@ -194,7 +194,7 @@
     "videos": 1
    },
    {
-    "species": "flathead_mullet",
+    "species": "barbels",
     "videos": 1
    },
    {
@@ -202,7 +202,7 @@
     "videos": 1
    },
    {
-    "species": "barbels",
+    "species": "flathead_mullet",
     "videos": 1
    }
   ],
@@ -255,11 +255,11 @@
     "videos": 1
    },
    {
-    "species": "flathead_mullet",
+    "species": "galilee_tilapia",
     "videos": 1
    },
    {
-    "species": "galilee_tilapia",
+    "species": "flathead_mullet",
     "videos": 1
    },
    {
@@ -306,11 +306,11 @@
  "halukim": {
   "fish": [
    {
-    "species": "barbels",
+    "species": "galilee_tilapia",
     "videos": 1
    },
    {
-    "species": "galilee_tilapia",
+    "species": "barbels",
     "videos": 1
    }
   ],
@@ -376,24 +376,17 @@
   "source": null
  },
  "jordan_inflow": {
-  "fish": [
-   {
-    "species": "barbels",
-    "videos": 0
-   }
-  ],
-  "methods": [
-   "zirzur"
-  ],
+  "fish": [],
+  "methods": [],
   "kayak": false,
   "videos": 1,
   "bottom": null,
   "features": [
-   "שפך נהר – מים זורמים ועכורים אחרי גשם"
+   "שפך נהר בתוך שמורת הבטיחה – הדייג אסור כל השנה"
   ],
   "access": null,
-  "best": "ספינינג לביניות בירדן",
-  "source": "בלוג מזולות"
+  "best": null,
+  "source": "רט\"ג 2026"
  },
  "jordan_outlet": {
   "fish": [],
@@ -509,8 +502,8 @@
    }
   ],
   "methods": [
-   "float",
-   "zirzur"
+   "zirzur",
+   "float"
   ],
   "kayak": false,
   "videos": 2,
@@ -625,11 +618,11 @@
     "videos": 2
    },
    {
-    "species": "barbels",
+    "species": "galilee_tilapia",
     "videos": 2
    },
    {
-    "species": "galilee_tilapia",
+    "species": "barbels",
     "videos": 2
    },
    {
