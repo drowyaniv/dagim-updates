@@ -1,8 +1,8 @@
 {
-    "versionCode":  76,
-    "versionName":  "0.76",
+    "versionCode":  77,
+    "versionName":  "0.77",
     "apk":  "dagim.apk",
-    "dataVersion":  109,
+    "dataVersion":  110,
     "files":  [
                   "content/catch_kinneret.json",
                   "content/map_kinneret.json",
